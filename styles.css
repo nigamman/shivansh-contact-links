@@ -48,9 +48,9 @@ h1 em{font-weight:500;color:var(--brown)}
 .elsewhere-heading h2{font:500 19px "Playfair Display",serif;letter-spacing:-.03em;margin:0}
 .elsewhere-heading h2 span{color:var(--clay)}
 .elsewhere-heading p{font:italic 11px "Playfair Display",serif;color:var(--muted);margin:0}
-.social-links{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.social{position:relative;min-height:55px;display:flex;align-items:center;justify-content:center;gap:7px;padding:8px 6px;text-decoration:none;font-size:10px;font-weight:600;border-right:1px solid var(--line);transition:background .2s,color .2s}
-.social:last-child{border-right:0}
+.social-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.social{position:relative;min-width:0;min-height:44px;display:flex;align-items:center;justify-content:flex-start;gap:9px;padding:9px 10px;text-decoration:none;font-size:10px;font-weight:600;border-bottom:1px solid var(--line);transition:background .2s,color .2s}
+.social:nth-child(n+5){border-bottom:0}
 .social img{width:19px;height:19px;object-fit:contain;flex:0 0 19px;transition:transform .2s}
 .social b{font-size:11px;font-weight:400;color:#a28a74;transition:transform .2s}
 .social:hover{background:var(--paper-light);color:var(--clay)}
@@ -92,7 +92,7 @@ h1 em{font-weight:500;color:var(--brown)}
  .elsewhere-heading{align-items:flex-end}
  .elsewhere-heading h2{font-size:17px}
  .elsewhere-heading p{font-size:9px}
- .social{min-height:49px;gap:5px;padding:7px 3px;font-size:8px}
+ .social{min-height:43px;gap:7px;padding:7px 8px;font-size:9px}
  .social img{width:17px;height:17px;flex-basis:17px}
  .social b{font-size:9px}
  .developer-link{margin-top:5px}
@@ -113,7 +113,7 @@ h1 em{font-weight:500;color:var(--brown)}
  .feature-cta>span{font-size:6px}
  .elsewhere-heading h2{font-size:15px}
  .elsewhere-heading p{font-size:8px}
- .social{font-size:7px;gap:3px;padding-inline:2px}
+ .social{font-size:8px;gap:6px;padding-inline:7px}
  .social img{width:15px;height:15px;flex-basis:15px}
  .social b{font-size:8px}
  .developer-link strong{font-size:12px}

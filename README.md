@@ -1,14 +1,20 @@
-# Shivansh Nigam — Link in Bio
+# Shivansh Nigam — Personal Link Hub
 
-Responsive personal link hub built with HTML, CSS and JavaScript.
+A mobile-first, responsive personal link-in-bio page.
 
-## Run locally
-Open index.html, or run `python -m http.server 8000` and visit http://localhost:8000.
+## Design
+- Space Grotesk + Space Mono + DM Serif Display typography
+- Dark-first palette with a light theme toggle
+- Portrait-led hero and compact mobile layout
+- Four app cards with real app artwork
+- Resume, portfolio, social profiles, Google Play developer profile and email
 
-## Links
-Edit config.js to update resume, Google Play developer profile, GitHub, LinkedIn, X, email and app URLs.
+## Profile assets
+The profile photo and app icons are served from the public assets directory of the portfolio repository:
+https://github.com/nigamman/new-modern-portfolio/tree/main/assets
 
-## Deploy
-Enable GitHub Pages in Settings → Pages, select the main branch and root folder. This is a static site and can also be deployed to Cloudflare Pages, Netlify or Vercel.
+## Deploy with GitHub Pages
+Repository Settings → Pages → Deploy from a branch → main → / (root).
 
-Before publishing, confirm the Google Drive resume is shared with anyone who has the link.
+## Update links
+Edit the URLs directly in index.html. The profile image and app artwork can be changed by replacing their image URLs.

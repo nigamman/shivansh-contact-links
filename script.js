@@ -1,25 +1,19 @@
 (() => {
-  const config = window.SITE_CONFIG || {links:{},apps:{}};
   const root = document.documentElement;
   const toggle = document.getElementById("themeToggle");
-  const saved = localStorage.getItem("sn-theme");
-  if (saved === "dark" || saved === "light") root.dataset.theme = saved;
+  const saved = localStorage.getItem("sn-contact-theme");
+  if (saved === "light" || saved === "dark") root.dataset.theme = saved;
+  const paintToggle = () => {
+    const light = root.dataset.theme === "light";
+    toggle.setAttribute("aria-label", light ? "Switch to dark theme" : "Switch to light theme");
+    toggle.querySelector(".theme-glyph").textContent = light ? "☾" : "☼";
+  };
+  paintToggle();
   toggle.addEventListener("click", () => {
-    const next = root.dataset.theme === "dark" ? "light" : "dark";
-    root.dataset.theme = next;
-    localStorage.setItem("sn-theme", next);
-    document.querySelector('meta[name="theme-color"]').content = next === "dark" ? "#151815" : "#f5f4ef";
+    root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+    localStorage.setItem("sn-contact-theme", root.dataset.theme);
+    document.querySelector('meta[name="theme-color"]').content = root.dataset.theme === "dark" ? "#171a19" : "#f2f0e8";
+    paintToggle();
   });
   document.getElementById("year").textContent = new Date().getFullYear();
-  document.querySelectorAll("[data-link]").forEach(el => {
-    const key = el.dataset.link, value = config.links?.[key] || "";
-    if (key === "email" && value) el.href = `mailto:${value}`;
-    else if (value) el.href = value;
-    else if (key === "email") el.href = "mailto:hello@example.com";
-    else el.hidden = true;
-  });
-  document.querySelectorAll("[data-app]").forEach(el => {
-    const value = config.apps?.[el.dataset.app] || "";
-    if (value) el.href = value; else el.hidden = true;
-  });
 })();
